@@ -1,13 +1,8 @@
 # KalaWaktu - [E07] The Surface Realm
 
-Aplikasi ToDo List (Personal & Shared) berbasis PHP Native, MySQL, RESTful API, dan PWA yang telah di-deploy ke server produksi.
+Sebelumnya saya mohon maaf atas ketelambatan pengumpulan dikarenakan kelalaian saya dalam melihat jadwal tugas bapak. Semoga saya dapat diberi sedikit permakluman dan mendapat nilai tugas. Terimakasih banyk
 
 ## Informasi Deployment
-- **Live URL:** https://ISI_DOMAIN_KAMU_DI_SINI
-- **Jenis Hosting:** ISI_JENIS_HOSTING (contoh: Shared Hosting - InfinityFree / PaaS - Railway)
+- **Live URL:** https://kalawaktu.rf.gd/
+- **Jenis Hosting:** Shared Hosting - InfinityFree 
 
-## Langkah-langkah Deployment
-1. Memisahkan kredensial database dan API Key dari `config.php` ke dalam file `.env` serta menyediakan `.env.example` dan `.gitignore`.
-2. Membuat database dan user baru di panel hosting, lalu mengimpor struktur tabel dan data awal dari `data.sql`.
-3. Mengunggah seluruh file aplikasi ke server dan mengatur nilai `.env` sesuai konfigurasi server produksi (`APP_ENV=production`, `APP_DEBUG=false`).
-4. Mengaktifkan sertifikat SSL/TLS agar aplikasi dapat diakses melalui protokol `HTTPS`.
